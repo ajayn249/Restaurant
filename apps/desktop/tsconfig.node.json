@@ -1,0 +1,10 @@
+{
+  "extends": "@restopos/tsconfig/node.json",
+  "include": ["src/main/**/*", "src/preload/**/*", "electron.vite.config.*"],
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["electron-vite/node"]
+  }
+}
